@@ -1,62 +1,66 @@
-# Hospital Management System 2023 🏥💉
+<div align="center">
 
-A Hospital Management System built using ASP.NET and C#. This application helps in managing patients, medical history, doctors, and appointments efficiently through a Windows Forms interface. It utilizes an MS SQL database for data management.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:10b981,100:0d1117&height=200&section=header&text=Hospital%20Management&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=C%23%20Windows%20Forms%20%2B%20MS%20SQL%20Server&descAlignY=58&descSize=16" width="100%"/>
 
-## Features ✨
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10b981&center=true&vCenter=true&width=600&lines=Patients%20%F0%9F%A7%91%E2%80%8D%E2%9A%95%EF%B8%8F;Doctors%20%F0%9F%91%A9%E2%80%8D%E2%9A%95%EF%B8%8F;Medical%20history%20%F0%9F%93%8B;Appointments%20%F0%9F%93%85" alt="typing"/></a>
 
-- **Add Patients**: Register and manage patient information. 🧑‍⚕️
-- **Medical History**: Track and update patient medical history. 📋
-- **Add Doctors**: Manage doctor profiles and details. 👩‍⚕️
-- **Appointments**: Schedule and manage patient appointments. 📅
+<br/>
 
-### View Details 📊
+<img src="https://img.shields.io/badge/C%23-512bd4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/.NET%20Framework-5c2d91?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows%20Forms-0078d4?style=for-the-badge&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL%20Server-cc2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 
-- **Patients**: View and update detailed information about registered patients, including contact details and medical records.
-- **Medical History**: Access a comprehensive history of each patient's medical conditions, treatments, and visit records.
-- **Doctors**: Review profiles of doctors, including their specialties, contact information, and availability.
-- **Appointments**: Monitor and manage scheduled appointments, including patient visits and doctor schedules.
+</div>
 
-## Technologies Used 💻
+## ✨ About
 
-- **ASP.NET**: For backend development and business logic.
-- **C#**: The programming language used for development.
-- **Windows Forms**: For the user interface.
-- **MS SQL Server**: For storing and managing data.
+A desktop **Hospital Management System** built with **C# Windows Forms** and an **MS SQL Server** database. It helps a hospital or clinic register patients and doctors, keep each patient's medical history and manage appointments.
 
-## Getting Started 🚀
+## 🚀 Features
 
-### Prerequisites
+| Module | What you can do |
+|---|---|
+| 🔐 **Login** | Secure entry to the system |
+| 🧑‍⚕️ **Add Patients** | Full name, date of birth, gender, age, address, phone and email |
+| 📋 **Medical History** | Past conditions, allergies, family medical history, diet & exercise habits, alcohol consumption |
+| 👩‍⚕️ **Add Doctors** | Doctor registration with medical license number and hospital / clinic name |
+| 📅 **Appointments** | Schedule and view appointment details |
+| 📊 **View Details** | Look up, update, clear or delete patient, doctor and appointment records |
 
-- Visual Studio or any C# compatible IDE
-- .NET Framework installed
-- MS SQL Server (for database management)
+## 🛠️ Getting started
 
-### Installation
+**Requirements:** Visual Studio, .NET Framework, MS SQL Server
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/pdntharusha/hospital-management-system-2023.git
-    ```
+```bash
+git clone https://github.com/pdntharusha/Hospital-Management-System-2023.git
+```
 
-2. Open the solution file (`.sln`) in Visual Studio.
+1. Open `WindowsFormsApp12.sln` in Visual Studio.
+2. Point the connection string at your SQL Server instance.
+3. Build and run (**F5**).
 
-3. Configure the database connection in the `appsettings.json` file (if applicable).
+## 📁 Project structure
 
-4. Build and run the project.
+```
+Hospital-Management-System-2023/
+├── WindowsFormsApp12.sln
+├── Hospital Managemt System.csproj
+├── Program.cs
+├── Form1.cs … Form7.cs      # login, home, patients, history, doctors, appointments
+└── *.xsd                    # dataset for the SQL database
+```
 
-## Usage 🖥️
+---
 
-- Launch the application using Windows Forms.
-- Use the navigation menu to manage patients, doctors, medical history, and appointments.
+<div align="center">
 
-## Contributing 🤝
+### 👨‍💻 Author
 
-Contributions are welcome! Please fork this repository and submit a pull request.
+**Nimesh Tharusha** · [@pdntharusha](https://github.com/pdntharusha) · 📧 pdntharusha@gmail.com
 
-## License 📜
+Released under the [MIT License](LICENSE).
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:10b981,100:0d1117&height=110&section=footer" width="100%"/>
 
-## Contact 📧
-
-For any inquiries, please contact pdntharusha@gmail.com.
+</div>
